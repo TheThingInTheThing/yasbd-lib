@@ -68,6 +68,14 @@ class EnRules(Rules):
         "Cabinet", "Commons", "Congress",
         "House of Representatives", "Parliament", "Senate",
         "Supreme Court",
+
+        # Government bodies and agencies (Bug #253: common capitalised
+        # organisation nouns that appear after geopolitical abbreviations
+        # like U.S. / U.K. mid-sentence)
+        "Government", "Persons", "Department", "Agency", "Customs",
+        "Embassy", "Consulate", "Administration", "Commission",
+        "Authority", "Board", "Bureau", "Council", "Ministry",
+        "Service", "Task Force",
     }
 
     DATE_WORDS = {
